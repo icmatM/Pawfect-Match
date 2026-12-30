@@ -122,7 +122,7 @@ function application(p) {
   show(`<form class="pad" data-route="apply" data-id="${p.id}">
     <h2 id="title">Adopt ${esc(p.name)}</h2><p>Applying as ${esc(state.user.name)}. Use sample details only.</p>
     <label>Home type<select name="home">${options(['House','Apartment','Other'])}</select></label>
-    <label>How will you care for ${esc(p.name)}?<textarea required name="message" minlength="10" maxlength="500" rows="4" placeholder="Describe your home and daily routine…"></textarea></label>
+    <label>How will you care for ${esc(p.name)}?<textarea required name="message" minlength="10" maxlength="500" rows="4" placeholder="Describe your home and daily routine (10–500 characters)."></textarea></label>
     <button class="orange wide">Send application</button>
   </form>`);
 }
